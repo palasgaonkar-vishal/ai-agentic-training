@@ -1,0 +1,20 @@
+{
+  "TKT-101": {
+    "status": "in_progress",
+    "priority": "high",
+    "owner": "platform-team",
+    "summary": "Investigate p99 latency spike on checkout API"
+  },
+  "TKT-102": {
+    "status": "resolved",
+    "priority": "medium",
+    "owner": "data-eng",
+    "summary": "Backfill Chinook sales reporting view"
+  },
+  "TKT-103": {
+    "status": "open",
+    "priority": "low",
+    "owner": "support-ops",
+    "summary": "Update internal runbook for token rotation"
+  }
+}
